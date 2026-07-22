@@ -6,7 +6,7 @@ import os
 # Page configuration
 st.set_page_config(page_title="Solar Site Survey Portal", page_icon="☀️", layout="centered")
 
-st.title("☀️ Ground Solar Site Survey Portal")
+st.title("☀️ Ground Mounted Solar Site Survey Portal")
 st.write("Complete this checklist while on-site. Fields marked with * are required.")
 st.markdown("---")
 
